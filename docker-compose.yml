@@ -1,0 +1,27 @@
+version: '3.8'
+
+services:
+  api:
+    build: ./apps/api
+    container_name: api
+    ports:
+      - '9000:9000'
+    environment:
+      - JWT_SECRET=hunter2
+      - ADMIN_PASSWORD=admin123
+      - NODE_ENV=production
+    volumes:
+      - api_data:/app/data
+    restart: always
+
+  web:
+    build: ./apps/web
+    container_name: web
+    ports:
+      - '3000:3000'
+    depends_on:
+      - api
+    restart: always
+
+volumes:
+  api_data: {}

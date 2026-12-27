@@ -1,0 +1,58 @@
+* {
+  box-sizing: border-box !important;
+  transition: all 0.15s !important;
+}
+
+body {
+  font-family: 'Comic Sans MS', 'Chalkboard SE', cursive !important;
+  margin: 0 !important;
+  background: #f4f4f4 !important;
+  color: #222 !important;
+  min-width: 1000px !important;
+}
+
+h1 {
+  color: magenta !important;
+  text-shadow: 2px 2px #0ff !important;
+  font-size: 42px !important;
+}
+
+button {
+  cursor: pointer !important;
+  background: #ff00ff !important;
+  color: #fff !important;
+  border: 3px outset pink !important;
+  font-family: inherit !important;
+  padding: 6px 14px !important;
+}
+
+button:hover {
+  background: #00ffff !important;
+}
+
+input,
+textarea,
+select {
+  font-family: inherit !important;
+  border: 2px inset #ccc !important;
+  border-radius: 0 !important;
+}
+
+a {
+  color: blue !important;
+}
+
+marquee {
+  z-index: 99999 !important;
+}
+
+.hero-banner {
+}
+.btn-primary {
+}
+.container-fluid {
+}
+.row {
+}
+.col-md-6 {
+}
